@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>foodpanda</title>
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShbQX-3iw27RRT8715x-g9uo9085B71IudZQc-oIuADYdQJ9Zixyk71FY&s=10" type="image/x-icon">
+    <link rel="stylesheet" href="foodstyle.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<!-- navbar -->
+<div class="navbar">
+
+  <div class="left-nav">
+  <div><img src="./images/chef_files/icon.png" alt="" height="100px" width="100px"></div>
+  <div><h3>foodpanda</h3></div>
+  </div>
+
+  <div class="side-nav">
+  <div class="login"><a href="foodpanda-login.html">Log In</a></div>
+  <div class="signup"><button>Sign Up for free delivery</button></div>
+
+  <div class="lang"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-globe2" viewBox="0 0 16 16">
+  <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855q-.215.403-.395.872c.705.157 1.472.257 2.282.287zM4.249 3.539q.214-.577.481-1.078a7 7 0 0 1 .597-.933A7 7 0 0 0 3.051 3.05q.544.277 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9 9 0 0 1-1.565-.667A6.96 6.96 0 0 0 1.018 7.5zm1.4-2.741a12.3 12.3 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332M8.5 5.09V7.5h2.99a12.3 12.3 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.6 13.6 0 0 1 7.5 10.91V8.5zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741zm-3.282 3.696q.18.469.395.872c.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a7 7 0 0 1-.598-.933 9 9 0 0 1-.481-1.079 8.4 8.4 0 0 0-1.198.49 7 7 0 0 0 2.276 1.522zm-1.383-2.964A13.4 13.4 0 0 1 3.508 8.5h-2.49a6.96 6.96 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667m6.728 2.964a7 7 0 0 0 2.275-1.521 8.4 8.4 0 0 0-1.197-.49 9 9 0 0 1-.481 1.078 7 7 0 0 1-.597.933M8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855q.216-.403.395-.872A12.6 12.6 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.96 6.96 0 0 0 14.982 8.5h-2.49a13.4 13.4 0 0 1-.437 3.008M14.982 7.5a6.96 6.96 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008zM11.27 2.461q.266.502.482 1.078a8.4 8.4 0 0 0 1.196-.49 7 7 0 0 0-2.275-1.52c.218.283.418.597.597.932m-.488 1.343a8 8 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"/></svg>
+  <span><h4>EN</h4></span></div>
+
+  <div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-basket3-fill" viewBox="0 0 16 16">
+  <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15.5a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5H.5a.5.5 0 0 1-.5-.5v-1A.5.5 0 0 1 .5 6h1.717L5.07 1.243a.5.5 0 0 1 .686-.172zM2.468 15.426.943 9h14.114l-1.525 6.426a.75.75 0 0 1-.729.574H3.197a.75.75 0 0 1-.73-.574z"/></svg></div>
+  </div>
+
+</div>
+<!-- hero section -->
+    <div class="heropanda">
+        <div class="h1"><h1>It's the food and <br> groceries you love <br> delivered</h1></div>
+        <div><img src="./images/chef_files/refresh-hero-home-pk.png" alt="" height="300px" width="100%"></div>
+    </div><br>
+
+    <div class="para"><h2>You prepare the food, we handle the rest</h2></div>
+    
+    <div class="parent"><img src="./images/chef_files/sizzling.jpg" alt="" height="300px" width="100%">
+        <div class="child"><h2>List your restaurant or shop on foodpanda</h2>
+        <p>Would you like millions of new customers to enjoy your amazing food and groceries? So would we!</p>
+        <p>It's simple: we list your menu and product lists online, help you process orders, pick them up, and deliver them to hungry pandas – in a heartbeat!</p>
+        <p>Interested? Let's start our partnership today!</p>
+        <button class="start">Get started</button>
+    </div>
+    </div>
+    
+    <div class="find">
+        <h2>Find us in these cities and many more!</h2>
+    </div>
+    
+    <div class="tiles">
+        <div class="city"><img src="./images/chef_files/Karachi.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Karachi</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/Lahore.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Lahore</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/Multan.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Multan</p></div>
+        </div>
+        
+
+        <div class="city"><img src="./images/chef_files/Islamabad.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Islamabad</p></div>
+        </div>
+        
+
+        <div class="city"><img src="./images/chef_files/city-tile-Abottabad.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Abbotabad</p></div>
+        </div>
+        
+
+        <div class="city"><img src="./images/chef_files/city-tile-Bahawalpur.jpg" alt="" height="150px" width="200px">
+         <div class="name"><p>Bahawalpur</p></div>
+        </div>
+       
+
+        <div class="city"><img src="./images/chef_files/city-tile-DeraGhaziKhan.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Dera Ghazi Khan</p></div>
+        </div>
+        
+        <div class="city"><img src="./images/chef_files/city-tile-Gujranwala.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Gujranwala</p></div>
+        </div>
+        
+        <div class="city"><img src="./images/chef_files/city-tile-Gujrat.jpg.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Gujrat</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Jhelum.jpg" alt="" height="150px" width="200px">
+        <div class="name"><P>Jhelum</P></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Kamoke.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Kamoke</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Larkana.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Larkana</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Mangla.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Mangla</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Mardan.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Mardan</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Murree.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Muree</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Okara.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Okara</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-PanoAqil.jpg" alt="" height="150px" width="200px">
+          <div class="name"><p>Pano Aqil</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Quetta.jpg" alt="" height="150px" width="200px">
+          <div class="name"><p>Quetta</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-RahimYarKhan.jpg" alt="" height="150px" width="200px">
+          <div class="name"><p>Rahim Yar Khan</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/city-tile-Sadiqabad.jpg" alt="" height="150px" width="200px">
+          <div class="name"><p>Sadiqabad</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/Faisalabad.jpg" alt="" height="150px" width="200px">
+          <div class="name"><p>Faislabad</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/Peshawar.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Peshawar</p></div>
+        </div>
+
+        <div class="city"><img src="./images/chef_files/Hyderabad.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Hyderabad</p></div>
+        </div>
+        <div class="city"><img src="./images/chef_files/Rawalpindi.jpg" alt="" height="150px" width="200px">
+        <div class="name"><p>Rawalpindi</p></div>
+        </div>
+    </div>
+
+    <div class="card-below">
+        <h2>Put us in your pocket</h2>
+    </div>
+
+    <div class="banner">
+        <div class="qr"><img src="./images/chef_files/pkhomepageqrcode.png" alt="" height="120px" width="120px"></div>
+        <div class="banner-text"><p>Download the food and groceries you love
+            <br>
+            It's all at your fingertips – the restaurants <br> and shops you love. Find the right food <br> and groceries to suit your mood, and make <br>the first bite last. Go ahead, download us.
+        </p></div>
+        <div class="mob"><img src="./images/chef_files/home-foodpanda-apps.png" alt="" height="300px" width="100%"></div>
+    </div>
+    <br>
+    <div class="banner-below">
+        <h2>Take your office out to lunch</h2>
+    </div>
+    
+    <div class="lunch" style="margin-top: 10%;">
+        <img src="./images/chef_files/lunch.jfif" alt="" height="200px" width="100%">
+        <div class="lunch-para">
+          <h2>foodpanda for business</h2>
+          <p>Order lunch or fuel for work-from-home, late nights in the office, corporate events, client meetings, and much more.</p>
+        </div>
+    </div>
+
+    <div class="faqs">
+    <div><h2>Order food and groceries online from the best restaurants and shops on foodpanda</h2></div>
+      <br>
+    <div><p>Are you hungry? Did you have a long and stressful day? Interested in getting a cheesy pizza delivered to your office or looking to avoid the weekly shop?Then foodpanda
+Pakistan is the right destination for you! foodpanda offers you a long and detailed list of the best restaurants and shops near you to help make your every day easier.</p></div>
+      <br>
+    <div><h2>What's new?</h2></div>
+    <br>
+    <div style="line-height: 40px;">
+       <li> ✓ Wide variety of restaurants and shops, an abundance of cuisines & products.</li>
+       <li> ✓ High quality delivery service.</li>
+       <li> ✓ Live chat feature to give App users instant help when they need it.</li>
+       <li> ✓ NEW: foodpanda grocery delivery! Discover the best shops, pharmacies, bakeries and more near you.</li>
+    </div>
+    <br>
+    <div><h2>Frequently Asked Questions</h2></div>
+    <br>
+    <div><h4>How can I get foodpanda delivery?</h4></div>
+    <br>
+    <div><p>To get foodpanda delivery, simply locate the restaurants and shops near you by typing in your address, browse through a variety of restaurants and cuisines, check menus
+and prices, choose your dishes and add them to the basket. Now you only need to checkout and make the payment. Soon your delicious food will arrive at your doorstep!</p></div>
+      <br>
+    <div><h4>Which takeout restaurants open now near me?</h4></div>
+      <br>
+    <div><p>You can check which takeout restaurants are open now near you by simply typing your address in the location bar on foodpanda and pressing search. You will see all the available restaurants and shops that deliver to your area.</p></div>
+      <br>
+    <div><h4>Does foodpanda deliver 24 hours?</h4></div>
+      <br>
+    <div><p>Yes, foodpanda in Pakistan delivers 24 hours. However, many restaurants may be unavailable for a late-night delivery. Please check which places in Pakistan deliver to you within 24 hours by using your address. You can also order groceries 24 hours a day via pandamart.</p></div>
+      <br>
+    <div><h4>Can you pay cash for foodpanda?</h4></div>
+      <br>
+    <div><p>Yes, you can pay cash on delivery for foodpanda in Pakistan.</p></div>
+      <br>
+    <div><h4>How can I pay foodpanda online?</h4></div>
+      <br>
+    <div><p>You can pay online while ordering at foodpanda Pakistan by using a credit or debit card or PayPal.</p></div>
+      <br>
+    <div><h4>Can I order foodpanda for someone else?</h4></div>
+      <br>
+    <div><p>Yes, foodpanda Pakistan allows you to place an order for someone else. During checkout, just update the name and delivery address of the person you're ordering for. Please keep in mind that if the delivery details are not correct and the order cannot be delivered, we won't be able to process a refund.</p></div>
+      <br>
+    <div><h4>How much does foodpanda charge for delivery?</h4></div>
+      <br>
+    <div><p>Delivery fee charged by foodpanda in Pakistan depends on many operational factors, most of all - location and the restaurant you are ordering from. You can always check the delivery fee while forming your order. Besides, you can filter the restaurants by clicking on the "Free Delivery" icon at the top of your restaurant listing.</p></div>
+      <br>
+    <div><h4>What restaurants let you order online?</h4></div>
+      <br>
+    <div><p>There are hundreds of restaurants on foodpanda Pakistan that let you order online. For example, KFC, McDonald's, Pizza Hut, OPTP, Hardee's, Domino's, Kababjees and many-many more! In order to check all the restaurants near you that deliver, just type in your address and discover all the available places.</p></div>
+      <br>
+    <div><h4>Does foodpanda have minimum order?</h4></div>
+      <br>
+    <div><p>Yes, many restaurants have a minimum order. The minimum order value depends on the restaurant you order from and is indicated during your ordering process.</p></div>
+      <br>
+    <div><h4>What is the difference between delivery and Pick-Up?</h4></div>
+      <br>
+    <div><p>If you choose delivery, a foodpanda rider will collect your order from the restaurant and take it to your chosen delivery address. If you choose Pick-Up, you can takeaway your food directly from the restaurant for extra savings – and to jump to the front of the queue. Pick-Up orders are available for restaurants only.</p></div>
+      <br>
+    <div><h4>Order food and groceries online with foodpanda now and enjoy a great dining experience!</h4></div>
+      <br><br>
+    </div>
+  <!-- footer -->
+    <div class="bottom">
+      <div><h3>foodpanda</h3></div>
+      <div><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></span> 
+<span></span>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg></div>
+    </div>
+
+    <div class="footer">
+    <div class="footer-top">
+      <hr>
+      <div>
+        <p>© 2023 foodpanda</p>
+      </div>
+
+      <div>
+        <p>Press <br>Help center <br>Refunds with Pandapay <br>Pandapay User Account <br>Terms and Conditions <br>Privacy policy </p>
+      </div>
+      
+      <div>
+        <p>Careers <br>Suggest a restaurant <br>Corporate Customer Cashback <br>Terms and Conditions <br>All cuisines foodpanda Magazine <br>Partner with us pandago - Request a rider foodpanda <br>Vouchers & Promo <br>Download foodpanda Apps</p>
+      </div>
+
+      <div>
+        <p>All cities  <br>Security <br>Update on COVID-19 in Pakistan <br>Pandamart Grocery Delivery <br>Pandapro - monthly subscription programme <br>Foodpanda home chef <br>Become an affiliate <br>Ramzan deals
+      </div>
+
+    </div>
+  </div>
+
+  <div class="states">
+     Laos  |  Combodia  |  Mayanmar  |  Thailand  |  Hong Kong  |  Taiwan  |  Malaysia  |  Singapore  |  Bangladesh 
+  </div>
+
+  
+</body>
+</html>
